@@ -1,0 +1,1 @@
+CREATE INDEX IX_Oyuncu_AdSoyad ON oyuncular(ad, soyad);
